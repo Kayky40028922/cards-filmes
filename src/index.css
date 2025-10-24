@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.topo{
+    height: 70px;
+    width: 100vw;
+    background-color: #2b2b2b;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+}
+button{
+    font-size: 27px;
+    border: none;
+    border-radius: 20px;
+    height: 70%;
+    width: 13%;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 600px);
+    width: 100vw;
+    height: 200vh;
+}
+.card{
+    height: 370px;
+    width: 580px;
+    background-color: #2b2b2b;
+    border-radius: 20px;
+    margin-left: 30px;
+    box-shadow: 1px 3px 5px;
+    display: flex;
+    margin-top: 90px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+.card:hover {
+    transform: scale(1.1);
+}
+.direita{
+    height: 100%;
+    width: 50%;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-left: 4px solid black;
+}
+.direita img{
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.esquerda{
+    height: 100%;
+    width: 50%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+.fichatec{
+    height: 40%;
+    width: 100%;
+    color: #ffff;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
+    align-items: start;
+    margin-left: 60px;
+    font-size: 20px;
+}
+.titulo{
+    color: rgb(13, 235, 161);
+    font-size: 30px;
+    text-align: center;
+    width: 280px;
+}
+.diretor, .ano, .genero{
+    color: rgb(255, 255, 255);
+    width: 250px;
+}
+.avaliacao{
+    color: #ffff;
+    margin-left: -180px;
+    height: 30px;
+    width: 70px;
+    background-color: rgb(142, 25, 200);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
